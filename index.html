@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMTC Route Quick Finder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>BMTC Route Quick Finder</h1>
+        <p>30 Main Bus Routes - Search by Route No., Stop, or Start/End Point.</p>
+
+        <input 
+            type="text" 
+            id="searchInput" 
+            placeholder="E.g. 500D, Silk Board, Hebbal..." 
+            onkeyup="filterRoutes()"
+        >
+        
+        <div id="resultsContainer">
+            </div>
+    </div>
+
+    <script src="script .js"></script>
+</body>
+</html>
